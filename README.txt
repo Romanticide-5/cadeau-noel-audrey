@@ -1,1 +1,1 @@
-Place tes images dans img/loading.jpg img/chapitre1.jpg img/chapitre2.jpg
+
